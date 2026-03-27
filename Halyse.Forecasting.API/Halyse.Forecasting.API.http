@@ -1,0 +1,6 @@
+@Halyse.Forecasting.API_HostAddress = http://localhost:5150
+
+GET {{Halyse.Forecasting.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
